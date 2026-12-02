@@ -1,0 +1,7 @@
+sku,model,MAE,RMSE
+DEMO-49,Holt-Winters,7.36,8.6
+DEMO-49,Prophet,5.43,7.68
+DEMO-11,Holt-Winters,10.3,11.18
+DEMO-11,Prophet,11.7,12.91
+DEMO-42,Holt-Winters,13.18,18.05
+DEMO-42,Prophet,13.1,14.68
